@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Sean Simon — Résumé | Washington, DC</title>
+		<meta
+			name="description"
+			content="Sean Simon's professional résumé - PR strategist focused on tech and public-sector brands in Washington, DC."
+		/>
+
+		<!-- Open Graph / Twitter -->
+		<meta property="og:title" content="Sean Simon — Résumé | Washington, DC" />
+		<meta
+			property="og:description"
+			content="Professional résumé for Sean Simon, PR strategist specializing in tech and B2G communications."
+		/>
+		<meta property="og:type" content="website" />
+		<meta
+			property="og:url"
+			content="https://www.seancliftonsimon.com/resume.html"
+		/>
+		<link rel="canonical" href="https://www.seancliftonsimon.com/resume.html" />
+		<link rel="icon" href="assets/favicon.ico" sizes="any" />
+		<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+		<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+		<!-- Google Fonts -->
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,900&family=IBM+Plex+Mono:wght@400;600&display=swap"
+			rel="stylesheet"
+		/>
+
+		<style>
+			/* ============ Design Tokens ============ */
+			:root {
+				/* Base palette (professional navy + tan) */
+				--bg: #ffffff;
+				--ink: #111111;
+				--ink-2: #333;
+				--ink-3: #555;
+				--rule: #d7cbb8; /* tan rule */
+				--accent: #153e75; /* navy */
+				--accent-ink: #0a1d36;
+				--link: #153e75;
+				--link-visited: #5b2a3a; /* muted burgundy for visited */
+				--paper: #faf7f1; /* subtle "paper" for editorial banners/cards */
+				--shadow: 0 1px 18px rgba(0, 0, 0, 0.06);
+				--max: 1080px;
+				--radius: 10px;
+				--leading: 1.6;
+				--grid-gap: clamp(16px, 2.6vw, 28px);
+				--dropcap: 5.8rem; /* size of the drop cap */
+			}
+
+			/* ============ Reset ============ */
+			*,
+			*::before,
+			*::after {
+				box-sizing: border-box;
+			}
+			html,
+			body {
+				height: 100%;
+			}
+			body {
+				margin: 0;
+				background: var(--bg);
+				color: var(--ink);
+				font: 400 17px / var(--leading) Inter, system-ui, -apple-system,
+					Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji",
+					"Segoe UI Emoji";
+				text-rendering: optimizeLegibility;
+				-webkit-font-smoothing: antialiased;
+			}
+			img {
+				max-width: 100%;
+				height: auto;
+				border: 0;
+			}
+			a {
+				color: var(--link);
+				text-decoration-thickness: 0.08em;
+				text-underline-offset: 0.15em;
+			}
+			a:visited {
+				color: var(--link-visited);
+			}
+			h1,
+			h2,
+			h3,
+			h4 {
+				margin: 0 0 0.5em 0;
+				font-family: "Source Serif 4", Georgia, Cambria, Times, serif;
+				line-height: 1.2;
+				letter-spacing: 0.2px;
+				color: var(--accent-ink);
+			}
+			h1 {
+				font-weight: 900;
+				font-size: clamp(2.2rem, 5.2vw, 3.2rem);
+			}
+			h2 {
+				font-weight: 800;
+				font-size: clamp(1.4rem, 2.6vw, 2rem);
+			}
+			h3 {
+				font-weight: 700;
+				font-size: clamp(1.1rem, 2.1vw, 1.35rem);
+			}
+
+			/* ============ Layout ============ */
+			.wrap {
+				width: min(100% - 32px, var(--max));
+				margin-inline: auto;
+			}
+			.grid {
+				display: grid;
+				gap: var(--grid-gap);
+				grid-template-columns: 1fr;
+			}
+			@media (min-width: 880px) {
+				.grid-2 {
+					grid-template-columns: 1.25fr 0.85fr;
+				}
+				.grid-3 {
+					grid-template-columns: 1fr 1fr 1fr;
+				}
+				.aside-right {
+					grid-template-columns: 1.3fr 0.8fr;
+				}
+			}
+
+			/* ============ Header / Nav ============ */
+			header {
+				position: sticky;
+				top: 0;
+				z-index: 50;
+				background: rgba(255, 255, 255, 0.92);
+				backdrop-filter: blur(5px);
+				border-bottom: 1px solid var(--rule);
+			}
+			.brand {
+				display: flex;
+				align-items: center;
+				gap: 14px;
+				padding-block: 14px;
+			}
+			.brand__monogram {
+				inline-size: 44px;
+				block-size: 44px;
+				border: 1px solid var(--ink-3);
+				border-radius: 50%;
+				display: grid;
+				place-items: center;
+				font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo,
+					Consolas, "Liberation Mono", monospace;
+				font-weight: 600;
+				color: var(--ink-2);
+				letter-spacing: 0.5px;
+				background: linear-gradient(#fff, #f8f6f1);
+				box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+			}
+			.brand__name {
+				font: 800 clamp(1.1rem, 2.5vw, 1.4rem) "Source Serif 4", Georgia, serif;
+				letter-spacing: 0.7px;
+				text-transform: uppercase;
+			}
+			.nav ul {
+				list-style: none;
+				display: flex;
+				gap: 18px;
+				margin: 0;
+				padding: 0;
+				align-items: center;
+			}
+			.nav {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+			}
+			.nav a {
+				color: var(--ink-2);
+				font-weight: 600;
+				text-decoration: none;
+			}
+			.nav a:hover {
+				text-decoration: underline;
+			}
+
+			/* Mobile nav */
+			.burger {
+				display: inline-flex;
+				gap: 8px;
+				align-items: center;
+				border: 1px solid var(--rule);
+				border-radius: 999px;
+				padding: 8px 12px;
+				background: #fff;
+			}
+			.burger span {
+				width: 18px;
+				height: 2px;
+				background: var(--ink-3);
+				display: block;
+				box-shadow: 0 6px 0 var(--ink-3), 0 -6px 0 var(--ink-3);
+			}
+			#menu {
+				display: none;
+			}
+			@media (max-width: 780px) {
+				.nav ul {
+					display: none;
+				}
+				#menu:checked + .nav ul {
+					display: flex;
+					flex-direction: column;
+					align-items: flex-start;
+					gap: 10px;
+					background: #fff;
+					padding: 14px;
+					border: 1px solid var(--rule);
+					border-radius: 10px;
+					position: absolute;
+					top: 60px;
+					right: 16px;
+					box-shadow: var(--shadow);
+				}
+				.brand {
+					padding-block: 10px;
+				}
+			}
+			@media (min-width: 781px) {
+				.burger {
+					display: none;
+				}
+			}
+
+			/* ============ Hero / Lede ============ */
+			.hero {
+				padding: clamp(22px, 5vw, 56px) 0;
+				border-bottom: 1px solid var(--rule);
+				background: linear-gradient(
+						to bottom,
+						rgba(250, 247, 241, 0.9),
+						rgba(255, 255, 255, 0)
+					)
+					0 0/100% 220px no-repeat;
+			}
+			.kicker {
+				font: 700 0.78rem "IBM Plex Mono", ui-monospace, monospace;
+				letter-spacing: 0.1em;
+				text-transform: uppercase;
+				color: var(--accent);
+				border: 1px solid var(--rule);
+				padding: 0.3rem 0.5rem;
+				border-radius: 999px;
+				display: inline-block;
+				background: #fff;
+			}
+			.lede {
+				font-family: "Source Serif 4", Georgia, serif;
+				font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+				color: var(--ink-2);
+				max-width: 62ch;
+			}
+
+			/* ============ Sections ============ */
+			section {
+				padding: clamp(8px, 1.5vw, 16px) 0;
+			}
+			.section__title {
+				display: flex;
+				align-items: center;
+				gap: 14px;
+				margin-bottom: 8px;
+			}
+			.section__title .rule {
+				flex: 1;
+				height: 1px;
+				background: repeating-linear-gradient(
+					90deg,
+					var(--rule),
+					var(--rule) 6px,
+					transparent 6px,
+					transparent 12px
+				);
+			}
+			.eyebrow {
+				font: 700 0.75rem "IBM Plex Mono", ui-monospace, monospace;
+				text-transform: uppercase;
+				letter-spacing: 0.1em;
+				color: var(--ink-3);
+			}
+			.card {
+				background: #fff;
+				border: 1px solid var(--rule);
+				border-radius: var(--radius);
+				box-shadow: var(--shadow);
+				padding: 18px;
+			}
+			.paper {
+				background: var(--paper);
+				border: 1px solid var(--rule);
+				border-radius: var(--radius);
+				padding: 18px;
+			}
+
+			/* ============ Lists / bylines ============ */
+			.bullets {
+				padding-left: 1.1em;
+			}
+			.bullets li {
+				margin: 0.35em 0;
+			}
+			.byline-list {
+				display: grid;
+				gap: 14px;
+			}
+			@media (min-width: 720px) {
+				.byline-list {
+					grid-template-columns: 1fr 1fr;
+				}
+			}
+
+			/* ============ Resume specific styles ============ */
+			.resume-header {
+				border-bottom: 1px solid var(--rule);
+				padding-bottom: 1.5rem;
+				margin-bottom: 2rem;
+			}
+			.contact-info {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.75rem 1.25rem;
+				color: var(--ink-3);
+				margin-top: 0.5rem;
+			}
+			.contact-info a {
+				color: inherit;
+				text-decoration: none;
+				border-bottom: 1px dotted var(--rule);
+			}
+			.contact-info a:hover {
+				border-bottom-color: var(--accent);
+			}
+			.resume-section {
+				margin-bottom: 0.75rem;
+			}
+			.resume-section h2 {
+				font-size: 1.1rem;
+				text-transform: uppercase;
+				letter-spacing: 0.12em;
+				margin: 1.75rem 0 0.6rem;
+				color: var(--accent);
+			}
+			.resume-section h3 {
+				font-size: 1rem;
+				margin: 0.75rem 0 0.25rem;
+				color: var(--accent-ink);
+			}
+			.company {
+				color: var(--ink-2);
+				font-weight: 600;
+			}
+			.location-date {
+				color: var(--ink-3);
+				font-size: 0.95rem;
+				margin-bottom: 0.5rem;
+			}
+			.role-title {
+				font-weight: 700;
+				color: var(--accent-ink);
+			}
+			.resume-section ul {
+				margin: 0.4rem 0 1rem 1.2rem;
+			}
+			.resume-section li {
+				margin: 0.28rem 0;
+			}
+			.divider {
+				height: 1px;
+				background: var(--rule);
+				margin: 1.5rem 0;
+			}
+
+			/* ============ Footer ============ */
+			footer {
+				border-top: 1px solid var(--rule);
+				padding: 24px 0 36px;
+				color: var(--ink-3);
+				font-size: 0.95rem;
+			}
+
+			/* ============ Utilities ============ */
+			.muted {
+				color: var(--ink-3);
+			}
+			.smallcaps {
+				font-variant-caps: all-small-caps;
+				letter-spacing: 0.06em;
+			}
+			.nowrap {
+				white-space: nowrap;
+			}
+			.visually-hidden {
+				position: absolute !important;
+				width: 1px;
+				height: 1px;
+				padding: 0;
+				margin: -1px;
+				overflow: hidden;
+				clip: rect(0, 0, 0, 0);
+				white-space: nowrap;
+				border: 0;
+			}
+			.tag {
+				display: inline-block;
+				padding: 0.28rem 0.6rem;
+				border: 1px solid var(--rule);
+				border-radius: 999px;
+				background: #fff;
+				font: 600 0.8rem Inter, sans-serif;
+				color: var(--ink-2);
+			}
+			.btn {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.6ch;
+				padding: 0.65rem 0.9rem;
+				border-radius: 8px;
+				text-decoration: none;
+				border: 1px solid var(--accent);
+				color: #fff;
+				background: var(--accent);
+			}
+			.btn--ghost {
+				background: transparent;
+				color: var(--accent);
+			}
+			.stack {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 8px;
+			}
+
+			/* Motion preferences */
+			@media (prefers-reduced-motion: reduce) {
+				* {
+					animation-duration: 0.01ms !important;
+					animation-iteration-count: 1 !important;
+					transition-duration: 0.01ms !important;
+					scroll-behavior: auto !important;
+				}
+			}
+
+			/* Print */
+			@media print {
+				header,
+				.btn,
+				.nav {
+					display: none !important;
+				}
+				a {
+					text-decoration: none;
+					color: inherit;
+				}
+				section {
+					padding: 10px 0;
+				}
+				body {
+					color: #000;
+				}
+			}
+		</style>
+	</head>
+
+	<body>
+		<header>
+			<div class="wrap">
+				<label
+					for="menu"
+					class="burger"
+					style="float: right; margin-top: 10px"
+					aria-label="Toggle menu"
+					aria-controls="primary-navigation"
+					aria-expanded="false"
+					><span></span
+				></label>
+				<input id="menu" type="checkbox" hidden />
+				<div class="nav">
+					<div class="brand">
+						<div class="brand__monogram">SS</div>
+						<div>
+							<div class="brand__name">Sean&nbsp;Simon</div>
+						</div>
+					</div>
+					<ul id="primary-navigation">
+						<li><a href="index.html">← Back to Home</a></li>
+					</ul>
+				</div>
+			</div>
+		</header>
+
+		<main class="hero">
+			<div class="wrap">
+				<span class="kicker">Professional Résumé</span>
+				<h1>Sean Clifton Simon</h1>
+				<div class="contact-info">
+					<span>Washington, DC</span>
+					<a href="mailto:seancliftonsimon@gmail.com"
+						>seancliftonsimon@gmail.com</a
+					>
+					<a href="https://www.seancliftonsimon.com" rel="me"
+						>seancliftonsimon.com</a
+					>
+					<a href="https://www.linkedin.com/in/sean-simon-29881212b/"
+						>LinkedIn</a
+					>
+				</div>
+			</div>
+		</main>
+
+		<section class="resume-section">
+			<div class="wrap">
+				<div class="section__title">
+					<h2>Summary</h2>
+					<div class="rule" aria-hidden="true"></div>
+				</div>
+				<p>
+					PR strategist for tech &amp; B2G. I coach execs for high-stakes
+					interviews, land coverage that moves deals, and turn complex products
+					into buyer-ready narratives.
+				</p>
+			</div>
+		</section>
+
+		<section class="resume-section">
+			<div class="wrap">
+				<div class="section__title">
+					<h2>Experience</h2>
+					<div class="rule" aria-hidden="true"></div>
+				</div>
+
+				<article class="card">
+					<h3>
+						<span class="role-title"
+							>Senior Account Executive (promoted from Account Executive) — Tech
+							PR &amp; Strategy</span
+						>
+					</h3>
+					<div class="company">Bluetext</div>
+					<div class="location-date">Washington, DC · 2024–Present</div>
+					<ul class="bullets">
+						<li>
+							Promoted; primary owner for 3 accounts. Coached ~12 SMEs/C-suite
+							leaders for 50+ interviews (including radio &amp; TV); built
+							briefs, ran mock interviews, and tightened soundbites for on-air.
+						</li>
+						<li>
+							Federal AI/B2G storyline. Built a credibility path around ATO/IL5
+							milestones and live deployments; secured placements and interviews
+							in top government-contracting and defense trades, accelerating
+							due-diligence conversations with public-sector buyers.
+						</li>
+						<li>
+							Enterprise tech (memory &amp; storage). Led comms for a top U.S.
+							memory/storage brand on the commercial side—framing cybersecurity
+							and data-protection value for business audiences; generated
+							executive briefings and product reviews across enterprise/business
+							press (distinct from B2G work).
+						</li>
+						<li>
+							Thought-leadership engine. Stood up a repeatable byline/op-ed
+							pipeline with research hooks and exec POV; delivered several
+							tier-one hits each quarter and maintained steady coverage in core
+							verticals.
+						</li>
+						<li>
+							Scaled outreach with AI (human-first, tech-assisted). Built a
+							media scanning + lead-development system that tripled the
+							qualified contact base while preserving pitch relevance for every
+							reporter/outlet; cut time-to-outreach and boosted meeting-set
+							rate.
+						</li>
+					</ul>
+				</article>
+
+				<article class="card">
+					<h3><span class="role-title">Assistant Account Executive</span></h3>
+					<div class="company">Ogilvy</div>
+					<div class="location-date">Washington, DC · Feb 2019–2024</div>
+					<ul class="bullets">
+						<li>
+							Coordinated PR and public-affairs campaigns for government and
+							corporate clients; owned client-facing communication across
+							strategy, creative, and production teams.
+						</li>
+						<li>
+							Developed research plans and messaging for large-scale
+							public-health campaigns; tracked deliverables, scope, and budget
+							across accounts.
+						</li>
+					</ul>
+				</article>
+
+				<article class="card">
+					<h3><span class="role-title">Analyst</span></h3>
+					<div class="company">Cision — Bulletin Intelligence</div>
+					<div class="location-date">Reston, VA · Feb 2018–Feb 2019</div>
+					<ul class="bullets">
+						<li>
+							Promoted to lead analyst on a multinational enterprise tech
+							client; wrote and curated a 60-story executive briefing for
+							C-suite stakeholders.
+						</li>
+						<li>
+							Produced social analytics, monitored PR efforts, and
+							contextualized industry news for decision-makers.
+						</li>
+					</ul>
+				</article>
+
+				<article class="card">
+					<h3><span class="role-title">Assistant Account Executive</span></h3>
+					<div class="company">PRR</div>
+					<div class="location-date">Washington, DC · Feb 2017–Feb 2018</div>
+					<ul class="bullets">
+						<li>
+							Built and monitored media strategies across transportation,
+							sustainability, and public health; wrote copy in client-specific
+							voices.
+						</li>
+						<li>
+							Supported community and promotional events for public-private
+							partnerships.
+						</li>
+					</ul>
+				</article>
+
+				<article class="card">
+					<h3><span class="role-title">Senior Fellow</span></h3>
+					<div class="company">Law Street Media</div>
+					<div class="location-date">Washington, DC · Jan 2016–Aug 2016</div>
+					<ul class="bullets">
+						<li>
+							Wrote 50+ articles and managed three interns for the site's
+							flagship project.
+						</li>
+					</ul>
+				</article>
+
+				<article class="card">
+					<h3><span class="role-title">Litigation Intern</span></h3>
+					<div class="company">Davis, Agnor, Rappaport &amp; Skalny</div>
+					<div class="location-date">Columbia, MD · Jul 2014–Aug 2014</div>
+					<ul class="bullets">
+						<li>
+							Prepared case briefs summarizing affidavits and supporting
+							documents for litigators.
+						</li>
+					</ul>
+				</article>
+			</div>
+		</section>
+
+		<section class="resume-section">
+			<div class="wrap">
+				<div class="section__title">
+					<h2>Education</h2>
+					<div class="rule" aria-hidden="true"></div>
+				</div>
+				<div class="card">
+					<h3><strong>The George Washington University</strong></h3>
+					<p>B.A., Communications (Minor: Psychology) · 2017</p>
+					<p class="muted">Mock Trial Captain, Secretary, Logistics Officer</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="resume-section">
+			<div class="wrap">
+				<div class="section__title">
+					<h2>Skills</h2>
+					<div class="rule" aria-hidden="true"></div>
+				</div>
+				<div class="card">
+					<ul class="bullets">
+						<li>
+							Media training &amp; spokesperson coaching · Message development ·
+							Executive briefings
+						</li>
+						<li>
+							Digital campaign management · Analytical writing · Research design
+						</li>
+						<li>
+							WordPress, Cision, Photoshop, Mailchimp, Google Analytics,
+							Hootsuite
+						</li>
+						<li>English &amp; French (fluent); Mandarin (limited)</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<footer>
+			<div class="wrap grid">
+				<div>
+					<div class="smallcaps">© <span id="y"></span> Sean Simon.</div>
+				</div>
+			</div>
+		</footer>
+
+		<script>
+			// Year
+			document.getElementById("y").textContent = new Date().getFullYear();
+
+			// Mobile nav a11y: keep aria-expanded in sync with checkbox
+			const menuCheckbox = document.getElementById("menu");
+			const menuLabel = document.querySelector('label[for="menu"]');
+			if (menuCheckbox && menuLabel) {
+				const syncExpanded = () => {
+					menuLabel.setAttribute(
+						"aria-expanded",
+						menuCheckbox.checked ? "true" : "false"
+					);
+				};
+				menuCheckbox.addEventListener("change", syncExpanded);
+				syncExpanded();
+			}
+		</script>
+	</body>
+</html>

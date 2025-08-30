@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Sean Simon — PR Strategist (Tech & B2G) | Washington, DC</title>
+		<meta
+			name="description"
+			content="Sean Simon is a Washington DC–based PR strategist focused on tech and public-sector brands—media relations, messaging, executive visibility, and thought leadership."
+		/>
+
+		<!-- Open Graph / Twitter -->
+		<meta
+			property="og:title"
+			content="Sean Simon — PR Strategist (Tech & B2G) | Washington, DC"
+		/>
+		<meta
+			property="og:description"
+			content="Media relations, messaging, executive visibility, and B2G PR."
+		/>
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://www.seancliftonsimon.com/" />
+		<meta
+			property="og:image"
+			content="https://www.seancliftonsimon.com/og-image.jpg"
+		/>
+		<meta name="twitter:card" content="summary_large_image" />
+		<link rel="canonical" href="https://www.seancliftonsimon.com/" />
+		<link rel="icon" href="assets/favicon.ico" sizes="any" />
+		<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+		<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+		<!-- Google Fonts -->
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,900&family=IBM+Plex+Mono:wght@400;600&display=swap"
+			rel="stylesheet"
+		/>
+
+		<style>
+			/* ============ Design Tokens ============ */
+			:root {
+				/* Base palette (professional navy + tan) */
+				--bg: #ffffff;
+				--ink: #111111;
+				--ink-2: #333;
+				--ink-3: #555;
+				--rule: #d7cbb8; /* tan rule */
+				--accent: #153e75; /* navy */
+				--accent-ink: #0a1d36;
+				--link: #153e75;
+				--link-visited: #5b2a3a; /* muted burgundy for visited */
+				--paper: #faf7f1; /* subtle "paper" for editorial banners/cards */
+				--shadow: 0 1px 18px rgba(0, 0, 0, 0.06);
+				--max: 1080px;
+				--radius: 10px;
+				--leading: 1.6;
+				--grid-gap: clamp(16px, 2.6vw, 28px);
+				--dropcap: 5.8rem; /* size of the drop cap */
+			}
+
+			/* ============ Reset ============ */
+			*,
+			*::before,
+			*::after {
+				box-sizing: border-box;
+			}
+			html,
+			body {
+				height: 100%;
+			}
+			body {
+				margin: 0;
+				background: var(--bg);
+				color: var(--ink);
+				font: 400 17px / var(--leading) Inter, system-ui, -apple-system,
+					Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji",
+					"Segoe UI Emoji";
+				text-rendering: optimizeLegibility;
+				-webkit-font-smoothing: antialiased;
+			}
+			img {
+				max-width: 100%;
+				height: auto;
+				border: 0;
+			}
+			a {
+				color: var(--link);
+				text-decoration-thickness: 0.08em;
+				text-underline-offset: 0.15em;
+			}
+			a:visited {
+				color: var(--link-visited);
+			}
+			h1,
+			h2,
+			h3,
+			h4 {
+				margin: 0 0 0.5em 0;
+				font-family: "Source Serif 4", Georgia, Cambria, Times, serif;
+				line-height: 1.2;
+				letter-spacing: 0.2px;
+				color: var(--accent-ink);
+			}
+			h1 {
+				font-weight: 900;
+				font-size: clamp(2.2rem, 5.2vw, 3.2rem);
+			}
+			h2 {
+				font-weight: 800;
+				font-size: clamp(1.4rem, 2.6vw, 2rem);
+			}
+			h3 {
+				font-weight: 700;
+				font-size: clamp(1.1rem, 2.1vw, 1.35rem);
+			}
+
+			/* ============ Layout ============ */
+			.wrap {
+				width: min(100% - 32px, var(--max));
+				margin-inline: auto;
+			}
+			.grid {
+				display: grid;
+				gap: var(--grid-gap);
+				grid-template-columns: 1fr;
+			}
+			@media (min-width: 880px) {
+				.grid-2 {
+					grid-template-columns: 1.25fr 0.85fr;
+				}
+				.grid-3 {
+					grid-template-columns: 1fr 1fr 1fr;
+				}
+				.aside-right {
+					grid-template-columns: 1.3fr 0.8fr;
+				}
+			}
+
+			/* ============ Header / Nav ============ */
+			header {
+				position: sticky;
+				top: 0;
+				z-index: 50;
+				background: rgba(255, 255, 255, 0.92);
+				backdrop-filter: blur(5px);
+				border-bottom: 1px solid var(--rule);
+			}
+			.brand {
+				display: flex;
+				align-items: center;
+				gap: 14px;
+				padding-block: 14px;
+			}
+			.brand__monogram {
+				inline-size: 44px;
+				block-size: 44px;
+				border: 1px solid var(--ink-3);
+				border-radius: 50%;
+				display: grid;
+				place-items: center;
+				font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo,
+					Consolas, "Liberation Mono", monospace;
+				font-weight: 600;
+				color: var(--ink-2);
+				letter-spacing: 0.5px;
+				background: linear-gradient(#fff, #f8f6f1);
+				box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+			}
+			.brand__name {
+				font: 800 clamp(1.1rem, 2.5vw, 1.4rem) "Source Serif 4", Georgia, serif;
+				letter-spacing: 0.7px;
+				text-transform: uppercase;
+			}
+			.nav ul {
+				list-style: none;
+				display: flex;
+				gap: 18px;
+				margin: 0;
+				padding: 0;
+				align-items: center;
+			}
+			.nav {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+			}
+			.nav a {
+				color: var(--ink-2);
+				font-weight: 600;
+				text-decoration: none;
+			}
+			.nav a:hover {
+				text-decoration: underline;
+			}
+
+			/* Mobile nav */
+			.burger {
+				display: inline-flex;
+				gap: 8px;
+				align-items: center;
+				border: 1px solid var(--rule);
+				border-radius: 999px;
+				padding: 8px 12px;
+				background: #fff;
+			}
+			.burger span {
+				width: 18px;
+				height: 2px;
+				background: var(--ink-3);
+				display: block;
+				box-shadow: 0 6px 0 var(--ink-3), 0 -6px 0 var(--ink-3);
+			}
+			#menu {
+				display: none;
+			}
+			@media (max-width: 780px) {
+				.nav ul {
+					display: none;
+				}
+				#menu:checked + .nav ul {
+					display: flex;
+					flex-direction: column;
+					align-items: flex-start;
+					gap: 10px;
+					background: #fff;
+					padding: 14px;
+					border: 1px solid var(--rule);
+					border-radius: 10px;
+					position: absolute;
+					top: 60px;
+					right: 16px;
+					box-shadow: var(--shadow);
+				}
+				.brand {
+					padding-block: 10px;
+				}
+			}
+			@media (min-width: 781px) {
+				.burger {
+					display: none;
+				}
+			}
+
+			/* ============ Hero / Lede ============ */
+			.hero {
+				padding: clamp(22px, 5vw, 56px) 0;
+				border-bottom: 1px solid var(--rule);
+				background: linear-gradient(
+						to bottom,
+						rgba(250, 247, 241, 0.9),
+						rgba(255, 255, 255, 0)
+					)
+					0 0/100% 220px no-repeat;
+			}
+			.kicker {
+				font: 700 0.78rem "IBM Plex Mono", ui-monospace, monospace;
+				letter-spacing: 0.1em;
+				text-transform: uppercase;
+				color: var(--accent);
+				border: 1px solid var(--rule);
+				padding: 0.3rem 0.5rem;
+				border-radius: 999px;
+				display: inline-block;
+				background: #fff;
+			}
+			.lede {
+				font-family: "Source Serif 4", Georgia, serif;
+				font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+				color: var(--ink-2);
+				max-width: 62ch;
+			}
+			.lede::first-letter {
+				float: left;
+				font-weight: 900;
+				font-size: var(--dropcap);
+				line-height: 0.85;
+				padding-right: 0.12em;
+				padding-top: 0.05em;
+				font-family: "Source Serif 4", Georgia, serif;
+				color: var(--accent);
+			}
+
+			/* ============ Sections ============ */
+			section {
+				padding: clamp(26px, 4vw, 44px) 0;
+			}
+			.section__title {
+				display: flex;
+				align-items: center;
+				gap: 14px;
+				margin-bottom: 16px;
+			}
+			.section__title .rule {
+				flex: 1;
+				height: 1px;
+				background: repeating-linear-gradient(
+					90deg,
+					var(--rule),
+					var(--rule) 6px,
+					transparent 6px,
+					transparent 12px
+				);
+			}
+			.eyebrow {
+				font: 700 0.75rem "IBM Plex Mono", ui-monospace, monospace;
+				text-transform: uppercase;
+				letter-spacing: 0.1em;
+				color: var(--ink-3);
+			}
+			.card {
+				background: #fff;
+				border: 1px solid var(--rule);
+				border-radius: var(--radius);
+				box-shadow: var(--shadow);
+				padding: 18px;
+			}
+			.paper {
+				background: var(--paper);
+				border: 1px solid var(--rule);
+				border-radius: var(--radius);
+				padding: 18px;
+			}
+
+			/* ============ Lists / bylines ============ */
+			.bullets {
+				padding-left: 1.1em;
+			}
+			.bullets li {
+				margin: 0.35em 0;
+			}
+			.byline-list {
+				display: grid;
+				gap: 14px;
+			}
+			@media (min-width: 720px) {
+				.byline-list {
+					grid-template-columns: 1fr 1fr;
+				}
+			}
+
+			/* ============ Sidebar (headshot block) ============ */
+			.portrait {
+				display: grid;
+				gap: 12px;
+				align-content: start;
+			}
+			.headshot {
+				width: clamp(180px, 30vw, 230px);
+				aspect-ratio: 1 / 1;
+				border-radius: 50%;
+				border: 1px solid var(--ink-3);
+				background: radial-gradient(
+						ellipse at 60% 40%,
+						rgba(0, 0, 0, 0.05),
+						transparent 60%
+					),
+					linear-gradient(#fff, #f7f4ed);
+				display: grid;
+				place-items: center;
+				color: var(--ink-3);
+				font: 600 0.9rem Inter, sans-serif;
+			}
+			.caption {
+				font-size: 0.9rem;
+				color: var(--ink-3);
+			}
+			.lede-note {
+				font: 600 0.85rem Inter, sans-serif;
+				color: var(--ink-3);
+			}
+
+			/* ============ Footer ============ */
+			footer {
+				border-top: 1px solid var(--rule);
+				padding: 24px 0 36px;
+				color: var(--ink-3);
+				font-size: 0.95rem;
+			}
+
+			/* ============ Utilities ============ */
+			.muted {
+				color: var(--ink-3);
+			}
+			.smallcaps {
+				font-variant-caps: all-small-caps;
+				letter-spacing: 0.06em;
+			}
+			.nowrap {
+				white-space: nowrap;
+			}
+			.visually-hidden {
+				position: absolute !important;
+				width: 1px;
+				height: 1px;
+				padding: 0;
+				margin: -1px;
+				overflow: hidden;
+				clip: rect(0, 0, 0, 0);
+				white-space: nowrap;
+				border: 0;
+			}
+			.tag {
+				display: inline-block;
+				padding: 0.28rem 0.6rem;
+				border: 1px solid var(--rule);
+				border-radius: 999px;
+				background: #fff;
+				font: 600 0.8rem Inter, sans-serif;
+				color: var(--ink-2);
+			}
+			.btn {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.6ch;
+				padding: 0.65rem 0.9rem;
+				border-radius: 8px;
+				text-decoration: none;
+				border: 1px solid var(--accent);
+				color: #fff;
+				background: var(--accent);
+			}
+			.btn--ghost {
+				background: transparent;
+				color: var(--accent);
+			}
+			.stack {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 8px;
+			}
+			.divider {
+				height: 1px;
+				background: var(--rule);
+				margin: 10px 0 14px;
+			}
+
+			/* Motion preferences */
+			@media (prefers-reduced-motion: reduce) {
+				* {
+					animation-duration: 0.01ms !important;
+					animation-iteration-count: 1 !important;
+					transition-duration: 0.01ms !important;
+					scroll-behavior: auto !important;
+				}
+			}
+
+			/* Print */
+			@media print {
+				header,
+				.btn,
+				.portrait .headshot,
+				.caption,
+				.nav,
+				.stack {
+					display: none !important;
+				}
+				a {
+					text-decoration: none;
+					color: inherit;
+				}
+				section {
+					padding: 10px 0;
+				}
+				body {
+					color: #000;
+				}
+			}
+		</style>
+
+		<!-- Schema.org Person -->
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "Person",
+				"name": "Sean Simon",
+				"jobTitle": "PR Strategist; Senior Account Executive",
+				"worksFor": {
+					"@type": "Organization",
+					"name": "Bluetext"
+				},
+				"url": "https://www.seancliftonsimon.com/",
+				"sameAs": ["https://www.linkedin.com/in/sean-simon-29881212b/"],
+				"knowsAbout": [
+					"Media relations",
+					"Executive visibility",
+					"Messaging",
+					"B2G PR",
+					"Tech PR",
+					"Public sector communications",
+					"SME coaching"
+				],
+				"address": {
+					"@type": "PostalAddress",
+					"addressLocality": "Washington",
+					"addressRegion": "DC",
+					"addressCountry": "US"
+				}
+			}
+		</script>
+	</head>
+
+	<body>
+		<header>
+			<div class="wrap">
+				<label
+					for="menu"
+					class="burger"
+					style="float: right; margin-top: 10px"
+					aria-label="Toggle menu"
+					aria-controls="primary-navigation"
+					aria-expanded="false"
+					><span></span
+				></label>
+				<input id="menu" type="checkbox" hidden />
+				<div class="nav">
+					<div class="brand">
+						<div class="brand__monogram">SS</div>
+						<div>
+							<div class="brand__name">Sean&nbsp;Simon</div>
+						</div>
+					</div>
+					<ul id="primary-navigation">
+						<li><a href="#home">Home</a></li>
+						<li><a href="#services">Services</a></li>
+						<li><a href="#writing">Writing</a></li>
+						<li><a href="#creative">Creative</a></li>
+						<li><a href="#about">About</a></li>
+						<li><a href="resume.html">Résumé</a></li>
+						<li><a href="#contact">Contact</a></li>
+					</ul>
+				</div>
+			</div>
+		</header>
+
+		<main id="home" class="hero">
+			<div class="wrap grid grid-2 aside-right">
+				<div>
+					<span class="kicker">Washington, DC — Tech & B2G PR</span>
+					<h1>
+						Media narratives and executive visibility that earn trust and
+						attention.
+					</h1>
+					<p class="lede">
+						I help technology and public-sector brands turn complex ideas into
+						coverage-ready stories—through crisp messaging, thoughtful media
+						relations, and programs that make subject-matter experts into
+						compelling spokespeople.
+					</p>
+					<div class="stack" style="margin-top: 16px">
+						<a class="btn" href="#contact" aria-label="Email Sean">Contact</a>
+						<a class="btn btn--ghost" href="#writing">Read my writing</a>
+					</div>
+				</div>
+
+				<!-- Sidebar headshot block -->
+				<aside class="portrait">
+					<figure
+						class="headshot"
+						style="
+							background-image: url('assets/headshot.png');
+							background-size: cover;
+							background-position: center;
+						"
+						aria-label="Headshot"
+					>
+						<span class="visually-hidden">Headshot</span>
+					</figure>
+					<div class="stack">
+						<span class="tag">Media relations</span>
+						<span class="tag">Executive visibility</span>
+						<span class="tag">Messaging</span>
+						<span class="tag">B2G PR</span>
+						<span class="tag">Thought leadership</span>
+					</div>
+				</aside>
+			</div>
+		</main>
+
+		<!-- Services -->
+		<section id="services">
+			<div class="wrap">
+				<div class="section__title">
+					<h2>Services</h2>
+					<div class="rule" aria-hidden="true"></div>
+				</div>
+				<div class="grid grid-3">
+					<div class="card">
+						<h3>Media Relations & Story Development</h3>
+						<ul class="bullets">
+							<li>
+								Narrative framing, pitch development, outlet and reporter
+								mapping
+							</li>
+							<li>Briefing materials and prep; embargo/launch orchestration</li>
+						</ul>
+					</div>
+					<div class="card">
+						<h3>Executive Visibility</h3>
+						<ul class="bullets">
+							<li>Bylines, op-eds, LinkedIn POVs, panel/speaking strategy</li>
+							<li>SME-to-spokesperson coaching; message discipline</li>
+						</ul>
+					</div>
+					<div class="card">
+						<h3>Public-Sector & B2G PR</h3>
+						<ul class="bullets">
+							<li>
+								Credibility signals for government buyers; partner/trade
+								ecosystems
+							</li>
+							<li>
+								Thought leadership tailored to procurement cycles and mission
+								fit
+							</li>
+						</ul>
+					</div>
+					<div class="card">
+						<h3>Messaging & Content</h3>
+						<ul class="bullets">
+							<li>Messaging houses, boilerplates, product positioning</li>
+							<li>
+								Case studies, customer stories, announcements & statements
+							</li>
+						</ul>
+					</div>
+					<div class="card">
+						<h3>Issues & Announcements</h3>
+						<ul class="bullets">
+							<li>Sensitive comms alignment with legal/compliance</li>
+							<li>Prep for hard questions; holding statements & FAQs</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Writing -->
+		<section id="writing">
+			<div class="wrap">
+				<div class="section__title">
+					<h2>Writing & Thought Leadership</h2>
+					<div class="rule" aria-hidden="true"></div>
+				</div>
+				<div class="paper" style="margin-bottom: 16px">
+					<p class="muted" style="margin: 0">
+						Selected pieces (more bylines and ghostwritten work available on
+						request):
+					</p>
+				</div>
+				<div class="byline-list">
+					<article class="card">
+						<h3>How to Train Experts as Effective Messengers</h3>
+						<p class="muted">
+							Practical coaching moves that turn brilliant SMEs into credible
+							spokespeople.
+						</p>
+						<a
+							class="btn btn--ghost"
+							rel="noopener"
+							target="_blank"
+							href="https://bluetext.com/blog/how-to-train-experts-as-effective-messengers/"
+							>Read on Bluetext</a
+						>
+					</article>
+					<article class="card">
+						<h3>B2G PR Strategies for Emerging AI Vendors</h3>
+						<p class="muted">
+							Positioning AI providers for trust with government buyers and
+							contracting ecosystems.
+						</p>
+						<a
+							class="btn btn--ghost"
+							rel="noopener"
+							target="_blank"
+							href="https://bluetext.com/blog/earn-trust-gain-traction-b2g-public-relations-strategies-for-emerging-ai-vendors/"
+							>Read on Bluetext</a
+						>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- Creative (kept secondary) -->
+		<section id="creative">
+			<div class="wrap">
+				<div class="section__title">
+					<h2>Creative</h2>
+					<div class="rule" aria-hidden="true"></div>
+				</div>
+				<div class="grid grid-3">
+					<div class="card">
+						<h3>Crosswords</h3>
+						<p class="muted">
+							Language, structure, and audience delight—applied to grids.
+						</p>
+						<a
+							class="btn btn--ghost"
+							href="https://www.seancliftonsimon.com/crosswords"
+							target="_blank"
+							rel="noopener"
+							>See puzzles</a
+						>
+					</div>
+					<div class="card">
+						<h3>Short Fiction</h3>
+						<p class="muted">
+							Narrative craft that informs how I frame complex stories for the
+							press.
+						</p>
+						<a
+							class="btn btn--ghost"
+							href="https://www.seancliftonsimon.com/creative"
+							target="_blank"
+							rel="noopener"
+							>Read more</a
+						>
+					</div>
+					<div class="card">
+						<h3>Video Projects</h3>
+						<p class="muted">
+							Editing and structure; lessons carried into message discipline.
+						</p>
+						<a
+							class="btn btn--ghost"
+							href="https://www.seancliftonsimon.com/home"
+							target="_blank"
+							rel="noopener"
+							>Explore</a
+						>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- About -->
+		<section id="about">
+			<div class="wrap grid grid-2">
+				<div>
+					<div class="section__title">
+						<h2>About</h2>
+						<div class="rule" aria-hidden="true"></div>
+					</div>
+					<p>
+						I’m a PR strategist in Washington, DC, currently serving as a Senior
+						Account Executive at <span class="nowrap">Bluetext</span>. My work
+						centers on media relations, executive visibility, and messaging for
+						technology and public-sector organizations.
+					</p>
+					<p>
+						Before agency life at Bluetext, I worked at Ogilvy on public-health
+						and consumer/tech accounts, at Bulletin Intelligence delivering
+						executive news analysis, and earlier at a boutique firm focused on
+						sustainability and community. Across roles, the throughline is
+						clear, precise language that helps teams say less—so audiences hear
+						more.
+					</p>
+					<div class="paper">
+						<div class="eyebrow">Snapshot</div>
+						<ul class="bullets">
+							<li>
+								Strengths: narrative framing, reporter mapping, SME coaching,
+								concise executive copy
+							</li>
+							<li>Sectors: enterprise tech, AI, B2G/public sector</li>
+							<li>
+								Tools: Cision, Google Workspace, basic Adobe tools; comfortable
+								with data-lite measurement
+							</li>
+						</ul>
+					</div>
+				</div>
+				<aside class="portrait">
+					<div>
+						<div class="eyebrow">Links</div>
+						<p>
+							<a
+								href="https://www.linkedin.com/in/sean-simon-29881212b/"
+								target="_blank"
+								rel="noopener"
+								>LinkedIn</a
+							>
+						</p>
+					</div>
+				</aside>
+			</div>
+		</section>
+
+		<!-- Contact -->
+		<section id="contact">
+			<div class="wrap">
+				<div class="section__title">
+					<h2>Contact</h2>
+					<div class="rule" aria-hidden="true"></div>
+				</div>
+				<div class="card">
+					<p class="muted">Email is best.</p>
+					<p>
+						<strong>Email:</strong>
+						<a href="mailto:seancliftonsimon@gmail.com"
+							>seancliftonsimon@gmail.com</a
+						>
+					</p>
+				</div>
+			</div>
+		</section>
+
+		<footer>
+			<div class="wrap grid">
+				<div>
+					<div class="smallcaps">© <span id="y"></span> Sean Simon.</div>
+				</div>
+			</div>
+		</footer>
+
+		<script>
+			// Year
+			document.getElementById("y").textContent = new Date().getFullYear();
+
+			// Mobile nav a11y: keep aria-expanded in sync with checkbox
+			const menuCheckbox = document.getElementById("menu");
+			const menuLabel = document.querySelector('label[for="menu"]');
+			if (menuCheckbox && menuLabel) {
+				const syncExpanded = () => {
+					menuLabel.setAttribute(
+						"aria-expanded",
+						menuCheckbox.checked ? "true" : "false"
+					);
+				};
+				menuCheckbox.addEventListener("change", syncExpanded);
+				syncExpanded();
+			}
+		</script>
+
+		<!--
+    Implementation notes:
+    - Swap in your headshot at /assets/headshot.png or replace the <figure> with <img src="...">.
+    - Add a current PDF resume under /assets/resume.pdf and link it where desired.
+    - To feature more writing, duplicate the .card items in #writing and update titles/URLs.
+  --></body>
+</html>
