@@ -1,0 +1,3 @@
+# Keep the old Wix crossword URL working on Netlify.
+/crosswords https://crossword.info/seansimon/ 302
+/crosswords/ https://crossword.info/seansimon/ 302
